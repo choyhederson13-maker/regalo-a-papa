@@ -1,0 +1,46 @@
+body {
+    background-color: #0b0f19;
+    color: #e2b45c;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg, #0f1626, #070a12);
+    border: 1px solid #e2b45c;
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.cover img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #e2b45c;
+    object-fit: cover;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: #e2b45c;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+.letter {
+    margin-top: 40px;
+    border-top: 1px solid #332511;
+    padding-top: 20px;
+}
+
+.letter p {
+    color: #ffffff;
+    line-height: 1.6;
+}
